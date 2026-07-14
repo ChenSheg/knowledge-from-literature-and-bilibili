@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Outputs / downloaded content (keep scripts, not data)
+pdfs/
+parsed/
+lit_results/
+lit_results.csv
+lit_results.json
+bili/
+*.pdf
+*.meta.json
+
+# Secrets / cookies / personal
+SESSDATA*
+cookies*.txt
+*.cookie
+.env
+.env.*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# Personal env note (optional)
+ENV.md

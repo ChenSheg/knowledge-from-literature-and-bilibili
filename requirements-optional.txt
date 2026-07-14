@@ -1,0 +1,15 @@
+# Optional dependencies for enhanced features.
+# The core paths (literature-search, OA download, Bilibili CC/conclusion subtitles)
+# are pure standard-library and need NONE of these.
+
+# Bilibili whisper fallback (audio transcription)
+yt-dlp
+faster-whisper
+av          # PyAV, decodes audio so ffmpeg.exe is NOT required
+
+# Literature parse: high-quality layout-aware Markdown
+pymupdf           # PyMuPDF (fitz)
+pymupdf4llm       # layout-aware Markdown backend (auto-preferred when installed)
+
+# Scanned / complex PDFs: MinerU (separate tool, invoked via CLI, not a library import)
+#   pip install -U "mineru[core]"
